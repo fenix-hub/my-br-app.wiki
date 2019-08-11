@@ -8,6 +8,7 @@ solo un Amministratore può modificare i dati relativi ad un utente e al proprio
 Nella sezione della *Gestione Prenotazioni* è possibile registrare una prenotazione compilando i campi (suddivisi in obbligatori ed aggiuntivi).   
 E' sempre possibile visionare l'elenco completo delle prenotazioni, modificare una prenotazione e cancellare una prenotazione.  
 > La versione **PRO** implementa il sistema automatizzato di registrazione di un cliente: ogni volta che viene registrata una prenotazione, il software verifica nel proprio database che questo clienta esista. Se esiste ne viene registrata una nuova prenotazione, altrimenti il cliente entra automaticamente nell'elenco dei clienti del locale.  
+
 ![Prenotazioni](https://github.com/fenix-hub/my-br-app/blob/source-code/screenshot/prenotazioni.png)
 
 ### Clienti [PRO]
