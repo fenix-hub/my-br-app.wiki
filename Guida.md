@@ -55,7 +55,7 @@ Le sezioni attualmente presenti nel software sono:
 - [Statistiche]()
 - [Staff]()
 - [Pannello]()
-- [Impostazioni]()
+- [Impostazioni]()  
 La versione **Free** presenterà le voci accessibili: Prenotazioni, Tavoli, Staff, Pannello, Impostazioni. 
 Alcune delle funzionalità presenti in queste voci saranno accessibili solo nella versione **PRO**. 
 Le restanti voci, tutte oscurate, saranno invece disponibili per la versione **PRO**, ovvero: Clienti, Materiali, Statistiche, (altre).
