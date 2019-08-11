@@ -37,7 +37,3 @@ Le varie voci del Sottomenu, per ogni Sezione, sono:
 | Elimina Prenotazione | | | | | | | |
 | Modifica Prenotazione | | | | | | | |
 | Elenco Prenotazioni | | | | | | | |
-
-***
-[ ⬅️ Prima Installazione ](https://github.com/fenix-hub/my-br-app/wiki/Prima-installazione)  
-[ Sezioni ➡️ ](https://github.com/fenix-hub/my-br-app/wiki/Sezioni)
