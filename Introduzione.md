@@ -1,7 +1,5 @@
 # My Booking Restaurant (FREE)
 
-### [Italiano]
-
 ## Descrizione
 
 *My Booking Restaurant* è un'applicazione Open Source realizzata per la gestione delle prenotazioni all'interno della propria attività, che sia un Ristorante, un Pub o un Albergo.  
@@ -27,11 +25,5 @@ In ogni caso, le funzionalità che la versione **Free** offre sono tutte le funz
 ## Licenza (FREE)
 
 Puoi trovare la licenza della versione *Free* open-source direttamente nella repository, o in [questa pagina](https://github.com/fenix-hub/my-br-app/blob/source-code/LICENSE)
-
-## Funzionamento
-
-*My Booking Restaurant (Free)* permette una facile e rapida gestione delle prenotazioni registrate nel proprio locale, e dei propri clienti.  
-
-Puoi trovare la guida completa al software, con didascalie e descrizioni, nella mia [MyBookingRestaurant WIKI](https://github.com/fenix-hub/my-br-app/wiki)
 
 
