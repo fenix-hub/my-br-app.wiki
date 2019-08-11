@@ -2,14 +2,13 @@
 Una volta effettuato l'accesso, un *Pannello* darà le informazioni principali relative all'utente connesso (nome e ruolo nello staff), e al ristorante (nome, telefono, via...) così che queste siano sempre disponibili a chiunque per qualsiasi evenienza.  
 Non è possibile modificare queste informazioni:
 solo un Amministratore può modificare i dati relativi ad un utente e al proprio ristorante.  
-![Pannello](https://github.com/fenix-hub/my-br-app/blob/source-code/SCREENSHOTS/pannello.png)
+![Pannello](https://github.com/fenix-hub/my-br-app/blob/source-code/screenshot/pannello.png)
 
 ### Prenotazioni 
 Nella sezione della *Gestione Prenotazioni* è possibile registrare una prenotazione compilando i campi (suddivisi in obbligatori ed aggiuntivi).   
 E' sempre possibile visionare l'elenco completo delle prenotazioni, modificare una prenotazione e cancellare una prenotazione.  
 > La versione **PRO** implementa il sistema automatizzato di registrazione di un cliente: ogni volta che viene registrata una prenotazione, il software verifica nel proprio database che questo clienta esista. Se esiste ne viene registrata una nuova prenotazione, altrimenti il cliente entra automaticamente nell'elenco dei clienti del locale.  
-
-![Prenotazioni](https://github.com/fenix-hub/my-br-app/blob/source-code/SCREENSHOTS/prenotazioni.png)
+![Prenotazioni](https://github.com/fenix-hub/my-br-app/blob/source-code/screenshot/prenotazioni.png)
 
 ### Clienti [PRO]
 > Questa sezione è esclusiva alla versione PRO
@@ -18,4 +17,4 @@ Nella sezione della *Gestione Clienti* è possibile registrare un nuovo cliente 
 Attraverso il bottone *elenco* è possibile visualizzare l'elenco completo di tutti i clienti per cui è stata registrata una prenotazione. Da qui è possibile effettuarne una nuova prenotazione con i campi già compilati. Automaticamente, il sistema incrementerà il numero di prenotazioni effettuate, e terrà sempre collegato il cliente con ogni singola prenotazione registrata.  
 Con il bottone *gestione* è possibile modificare o eliminare uno o più clienti nel proprio elenco.  
 Con il bottone *registra* è possibile registrare un nuovo cliente.  
-![Clienti](https://github.com/fenix-hub/my-br-app/blob/source-code/SCREENSHOTS/clienti.png)
+![Clienti](https://github.com/fenix-hub/my-br-app/blob/source-code/screenshot/clienti.png)
