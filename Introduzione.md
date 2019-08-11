@@ -1,5 +1,3 @@
-# My Booking Restaurant (FREE)
-
 ## Descrizione
 
 *My Booking Restaurant* è un'applicazione Open Source realizzata per la gestione delle prenotazioni all'interno della propria attività, che sia un Ristorante, un Pub o un Albergo.  
