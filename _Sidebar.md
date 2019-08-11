@@ -6,7 +6,7 @@
 ## [📚](https://github.com/fenix-hub/my-br-app/wiki/Guida) Guida
 ### - [Prima Installazione](https://github.com/fenix-hub/my-br-app/wiki/Prima-installazione)
 #### 1. [Compilazione dei Campi](https://github.com/fenix-hub/my-br-app/wiki/Prima-installazione#compilazione-dei-campi)
-#### 2. [Specifice sui Campi](https://github.com/fenix-hub/my-br-app/wiki/Prima-installazione#specifice-sui-campi)
+#### 2. [Specifiche sui Campi](https://github.com/fenix-hub/my-br-app/wiki/Prima-installazione#specifiche-sui-campi)
 ### - [Interfaccia Generale](https://github.com/fenix-hub/my-br-app/wiki/Interfaccia-generale)
 #### 1. [Schermata principale](https://github.com/fenix-hub/my-br-app/wiki/Interfaccia-generale#Schermata-principale)
 #### 2. [Barra Superiore](https://github.com/fenix-hub/my-br-app/wiki/Interfaccia-generale#barra-superiore)
