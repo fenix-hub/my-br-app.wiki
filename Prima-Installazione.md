@@ -25,6 +25,3 @@ Per una guida più specifica ai **Ruoli** del software, visitare la [sezione Ruo
 - *(5.)* il ruolo dal punto di vista della gestione del software.
 
 Terminata la compilazione dei campi, il software sarà inizializzato e nel giro di pochi secondi sarà subito funzionante.  
-
-***
-[ Interfaccia Generale ➡️ ](https://github.com/fenix-hub/my-br-app/wiki/Interfaccia-generale)
