@@ -80,14 +80,14 @@ Non è possibile modificare queste informazioni:
 solo un Amministratore può modificare i dati relativi ad un utente e al proprio ristorante.  
 ![Pannello](https://github.com/fenix-hub/my-br-app/blob/source-code/SCREENSHOTS/pannello.png)
 
-### Prenotazioni (Elenco, Registra, Elimina, Modifica)
+### Prenotazioni 
 Nella sezione della *Gestione Prenotazioni* è possibile registrare una prenotazione compilando i campi (suddivisi in obbligatori ed aggiuntivi).   
 E' sempre possibile visionare l'elenco completo delle prenotazioni, modificare una prenotazione e cancellare una prenotazione.  
 > La versione **PRO** implementa il sistema automatizzato di registrazione di un cliente: ogni volta che viene registrata una prenotazione, il software verifica nel proprio database che questo clienta esista. Se esiste ne viene registrata una nuova prenotazione, altrimenti il cliente entra automaticamente nell'elenco dei clienti del locale.  
 
 ![Prenotazioni](https://github.com/fenix-hub/my-br-app/blob/source-code/SCREENSHOTS/prenotazioni.png)
 
-### Clienti [PRO] (Elenco, Registra, Prenota, Gestisci)
+### Clienti [PRO]
 > Questa sezione è esclusiva alla versione PRO
 
 Nella sezione della *Gestione Clienti* è possibile registrare un nuovo cliente compilando i campi (suddivisi in oblbigatori ed aggiuntivi).  
