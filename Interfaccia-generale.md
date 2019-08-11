@@ -39,5 +39,5 @@ Le varie voci del Sottomenu, per ogni Sezione, sono:
 | Elenco Prenotazioni | | | | | | | |
 
 ***
-<!-- .slide: style="text-align: left;"> -->  [ ⬅️ Prima Installazione ](https://github.com/fenix-hub/my-br-app/wiki/Prima-installazione)  
+[ ⬅️ Prima Installazione ](https://github.com/fenix-hub/my-br-app/wiki/Prima-installazione)  
 [ Sezioni ➡️ ](https://github.com/fenix-hub/my-br-app/wiki/Sezioni)
