@@ -16,7 +16,7 @@ Le informazioni richieste si suddivideranno in *Informazioni sul Locale*, *Infor
 | Telefono | Conferma Password Utente* | |
 
 
-### Specifice sui campi  
+### Specifiche sui campi  
 - *(1.)* per *Ruolo* si intende il livello dal punto di vista del software, e non il livello del personale dal punto di vista aziendale. Poichè è il campo nella sezione "Proprietario", automaticamente è impostato su **Amministratore Proprietario**.  
 Per una guida più specifica ai **Ruoli** del software, visitare la [sezione Ruoli]();  
 - *(2.)* i campi *Nome Utente* e *Password Utente* saranno i dati di accesso utilizzati per l'account aziendale nel software. Il nome utente può essere diverso dai dati personali del Proprietario.  
