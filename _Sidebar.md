@@ -12,3 +12,8 @@
 #### 1. [Barra Superiore](https://github.com/fenix-hub/my-br-app/wiki/Guida#barra-superiore)
 #### 2. [Menu](https://github.com/fenix-hub/my-br-app/wiki/Guida#Menu)
 #### 3. [Sottomenu](https://github.com/fenix-hub/my-br-app/wiki/Guida#Sottomenu)
+### - [Sezioni](https://github.com/fenix-hub/my-br-app/wiki/Guida#sezioni)
+#### 1. [Pannello](https://github.com/fenix-hub/my-br-app/wiki/Guida#Pannello)
+#### 2. [Pannello](https://github.com/fenix-hub/my-br-app/wiki/Guida#Prenotazioni)
+#### 1. [Pannello](https://github.com/fenix-hub/my-br-app/wiki/Guida#Pannello)
+#### 1. [Pannello](https://github.com/fenix-hub/my-br-app/wiki/Guida#Pannello)
