@@ -2,7 +2,7 @@
 Ogni volta che il software verrà aperto, comparirà la sezione di accesso all'interno della schermata principale.
 Immediata e pulita, chiederà di inserire solamente il *Nome Utente* e la *Password* (se necessaria) per l'accesso al proprio account.  
 L'utilizzo di un account è necessario nel momento in cui si vuole garantire ad ogni membro del proprio personale di poter gestire autonomamente, ma in sincronia con gli altri utenti, le prenotazioni e i tavoli.  
-Inoltre, l'utilizzo di un account permette agli *Amministratori* e all'*Amministratore proprietario* di poter monitorare l'attività di ogni utente attraverso il [pannello delle attività]() nella sezione **[Staff]()**.
+Inoltre, l'utilizzo di un account permette agli *Amministratori* e all'*Amministratore proprietario* di poter monitorare l'attività di ogni utente attraverso il [pannello delle attività]() nella sezione **[Staff](https://github.com/fenix-hub/my-br-app/wiki/Sezioni#Staff)**.
 ![Accesso](https://github.com/fenix-hub/my-br-app/blob/source-code/SCREENSHOTS/accesso.png)
 
 ### Barra superiore
