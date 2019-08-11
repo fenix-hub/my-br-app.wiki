@@ -1,2 +1,2 @@
-**My Booking Restaurant - *Introduzione***  
+**My Booking Restaurant**  
 Nicolò Santilio - 2019 
