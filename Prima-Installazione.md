@@ -1,4 +1,7 @@
 Se è la prima volta che aprite il programma dopo averlo scaricato, verrano richieste una serie di informazioni relative al locale che si sta gestendo e al proprio personale.  
+> Nella prima schermata sarà presente anche un campo denominato **"Token Locale"**: questo campo è necessario riempirlo solo nel momento in cui l'installazione del programma avvenga su un dispositivo aggiuntivo appartenente al personale, interno o esterno al locale stesso.  
+Attraverso questo token è infatti possibile saltare la compilazione dei campi e accedere subito attraverso il proprio pannello utente direttamente al proprio locale. Per maggiori informazioni, andare direttamente a [Installazione su altre piattaforme](https://github.com/fenix-hub/my-br-app/wiki/Prima-Installazione/installazione-su-altre-piattaforme)
+
 Verranno segnati con un `*` rosso tutti i campi obbligatori per il corretto funzionamento del software.  
 Ad ogni modo, sia i campi obbligatori che quelli opzionali potranno essere modificati in seguito da parte dell'Amministratore o dei membri dello staff addetti a tali modifiche.
 **@immagine**
@@ -25,3 +28,8 @@ Per una guida più specifica ai **Ruoli** del software, visitare la [sezione Ruo
 - *(5.)* il ruolo dal punto di vista della gestione del software.
 
 Terminata la compilazione dei campi, il software sarà inizializzato e nel giro di pochi secondi sarà subito funzionante.  
+
+### Installazione su altre piattaforme
+Questa procedura è richiesta solo *una volta per locale*. 
+Ciò significa che, nel momento in cui sia necessario installare il software su altre piattaforme o altri dispositivi per accedere allo stesso locale, questa procedura verrà saltata.  
+Al termine della prima installazione verrà generato un token che verrà salvato nel proprio sistema. Questo token sarà quello dal utilizzare su altri dispositivi per saltare la compilazione dei campi e passare direttamente nel proprio locale, è dunque importante non divulgare questo token per evitare accessi indesiderati (ogni accesso viene comunque codificato e controllato).  
